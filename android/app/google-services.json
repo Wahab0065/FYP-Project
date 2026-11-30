@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "794516614218",
+    "project_id": "stms-33f88",
+    "storage_bucket": "stms-33f88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:794516614218:android:fafda4c440e2f96f260ab3",
+        "android_client_info": {
+          "package_name": "com.truckmanagementsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQOW8fioRqgDAkLEf-8Z2aiiAxNsIGJXQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
